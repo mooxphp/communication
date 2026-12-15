@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'id' => 'ID',
+    'domain' => 'Fachfeld',
+    'value' => 'Wert',
+    'value_invalid_email' => 'Der Wert ist keine E-Mail-Adresse.',
+    'value_invalid_phone' => 'Der Wert ist keine Telefonnummer.',
+    'value_invalid_url' => 'Der Wert ist keine Website.',
+    'communication_type_invalid' => 'Der Kommunikationstyp hat keine gültige Prüfart.',
+    'label' => 'Bezeichnung',
+    'is_primary' => 'Primär',
+    'is_verified' => 'Verifiziert',
+    'verified_at' => 'Verifiziert am',
+    'note' => 'Notiz',
+    'mandatory' => 'Pflicht',
+    'validation_type' => 'Validierungstyp',
+    'locale' => 'Locale',
+    'title' => 'Titel',
+    'slug' => 'Slug',
+    'owner' => 'Owner',
+    'owner_id' => 'Owner',
+    'owner_type' => 'Owner-Typ',
+    'communication_type_id' => 'Kommunikationstyp',
+    'data' => 'Data',
+    'created_at' => 'Erstellt am',
+    'updated_at' => 'Aktualisiert am',
+];

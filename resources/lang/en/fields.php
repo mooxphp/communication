@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'id' => 'ID',
+    'domain' => 'Domain',
+    'value' => 'Value',
+    'value_invalid_email' => 'The value is not an email address.',
+    'value_invalid_phone' => 'The value is not a phone number.',
+    'value_invalid_url' => 'The value is not a website.',
+    'communication_type_invalid' => 'The communication type has no valid validation type.',
+    'label' => 'Label',
+    'is_primary' => 'Primary',
+    'is_verified' => 'Verified',
+    'verified_at' => 'Verified at',
+    'note' => 'Note',
+    'mandatory' => 'Mandatory',
+    'validation_type' => 'Validation type',
+    'locale' => 'Locale',
+    'title' => 'Title',
+    'slug' => 'Slug',
+    'owner' => 'Owner',
+    'owner_id' => 'Owner',
+    'owner_type' => 'Owner type',
+    'communication_type_id' => 'Communication type',
+    'data' => 'Data',
+    'created_at' => 'Created at',
+    'updated_at' => 'Updated at',
+];
